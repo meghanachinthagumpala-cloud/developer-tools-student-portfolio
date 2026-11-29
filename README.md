@@ -1,83 +1,29 @@
-# developer-tools-student-portfolio
 
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Student Portfolio</title>
-</head>
-<body>
+# Student Portfolio
 
-    <header>
-        <h1>Welcome to My Student Portfolio</h1>
-        <p>My Personal Website</p>
-    </header>
+## About the Project
+This is my personal student portfolio website created to showcase my skills, projects, education and contact information.
 
-    <hr>
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
 
-    <h2>About Me</h2>
-    <p>Hello! I am a Computer Science student.
-    I am interested in learning programming,
-    web development and new technologies.</p>
+## Features
+- Home page
+- Skills page
+- Projects page
+- Contact page
+- Responsive design
 
-    <hr>
+## Live Website
+https://meghanachinthagumpala-cloud.github.io/developer-tools-student-portfolio/
 
-    <h2>Educational Qualification</h2>
-    <table border="1" cellpadding="10">
-        <tr>
-            <th>Course</th>
-            <th>Institution</th>
-        </tr>
-        <tr>
-            <td>B.Tech</td>
-            <td>Computer Science</td>
-        </tr>
-        <tr>
-            <td>Intermediate</td>
-            <td>Narayana</td>
-        </tr>
-    </table>
+## GitHub Repository
+https://github.com/meghanachinthagumpala-cloud/developer-tools-student-portfolio
 
-    <hr>
+## Author
+Vishnupriya
 
-    <h2>Technical Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>Java</li>
-        <li>C Programming</li>
-        <li>HTML</li>
-        <li>CSS</li>
-    </ul>
-
-    <hr>
-
-    <h2>My Projects</h2>
-    <ol>
-        <li>Student Portfolio Website</li>
-        <li>Python Calculator</li>
-        <li>Library Management System</li>
-    </ol>
-
-    <hr>
-
-    <h2>Hobbies</h2>
-    <ul>
-        <li>Painting</li>
-        <li>Listening to Music</li>
-        <li>Learning New Technologies</li>
-    </ul>
-
-    <hr>
-
-    <h2>Contact Details</h2>
-    <p>Email: your-email@gmail.com</p>
-    <p>GitHub: github.com/your-username</p>
-
-    <hr>
-
-    <footer>
-        <p>© 2026 My Student Portfolio</p>
-        <p>Thank You for Visiting!</p>
-    </footer>
-
-</body>
-</html>
